@@ -1,0 +1,38 @@
+:root {
+  color-scheme: light dark;
+  font: 100%/1.6 system-ui, sans-serif;
+  color: #2e241d;
+  background: #fff8ed;
+}
+
+main {
+  box-sizing: border-box;
+  max-width: 47rem;
+  margin: auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+h2 {
+  margin-top: 2rem;
+}
+
+a {
+  color: #8a321d;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #fff2db;
+    background: #261c17;
+  }
+
+  a {
+    color: #ffb792;
+  }
+}
