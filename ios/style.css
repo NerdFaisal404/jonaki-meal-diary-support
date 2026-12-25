@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light;
+  color: #191613;
+  background: #f8f5ef;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+body { margin: 0 auto; max-width: 44rem; padding: 1.25rem clamp(1.25rem, 6vw, 3rem) 4rem; }
+header { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; justify-content: space-between; padding-block: 0.75rem; border-bottom: 1px solid #ded7ca; }
+main { padding-top: 1.5rem; }
+.brand { font-weight: 650; }
+.date { color: #5a5147; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.17; }
+h1 { margin-block: 0.5rem; font-size: clamp(2.3rem, 7vw, 3.4rem); }
+h2 { margin-block: 2rem 0.7rem; font-size: 1.5rem; }
+p { margin-block: 0 0.95rem; }
+a { color: #923727; text-underline-offset: 0.16em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
